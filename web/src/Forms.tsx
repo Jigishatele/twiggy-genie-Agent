@@ -1,5 +1,6 @@
 import { type FormEvent, type ReactNode, useEffect, useRef, useState } from 'react';
 import { type Options, type User, DIET_LABEL, api, label } from './api.ts';
+import { ThemeButton } from './theme.tsx';
 
 export function useSubmit(action: (form: FormData) => Promise<void>) {
   const [error, setError] = useState('');
@@ -64,6 +65,7 @@ export function AuthPage({ options, onUser }: { options: Options; onUser: (user:
         <h1>Say what you're craving. Genie handles the rest.</h1>
         <p>Tell Genie about your diet and allergies once. Every dish is checked before it reaches your cart, and nothing is ordered until you say yes.</p>
         <blockquote>“Order something spicy under ₹300 that arrives in 30 minutes, no peanuts.”</blockquote>
+        <ThemeButton />
       </section>
       <form onSubmit={onSubmit} className="card">
         <div className="tabs" role="tablist">

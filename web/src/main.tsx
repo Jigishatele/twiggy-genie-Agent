@@ -8,6 +8,7 @@ import { CartPanel } from './Cart.tsx';
 import { Chat } from './Chat.tsx';
 import { AuthPage, ConnectDialog, ProfileDialog } from './Forms.tsx';
 import { GroupPage } from './Group.tsx';
+import { ThemeButton, applySavedTheme } from './theme.tsx';
 
 const UPDATE_TEXT: Record<string, string> = {
   ACCEPTED: 'accepted your order', PREPARING: 'is cooking your food', OUT_FOR_DELIVERY: 'has sent your food out for delivery',
@@ -51,6 +52,7 @@ function Home({ user, options, setUser }: { user: User; options: Options; setUse
           <span>{user.city}</span>
         </button>
         <nav>
+          <ThemeButton />
           <button className="quiet" onClick={() => setDialog('connect')}>Connect Claude</button>
           <button className="quiet" onClick={() => void api('/chat', undefined, 'DELETE').then(() => setMessages([]), (e) => setError(e.message))}>New chat</button>
           <button className="quiet" onClick={() => void api('/auth/logout', {}).then(() => setUser(null), (e) => setError(e.message))}>Log out</button>
@@ -82,4 +84,5 @@ function App() {
   return <Home key={user.id} user={user} options={options} setUser={setUser} />;
 }
 
+applySavedTheme();
 createRoot(document.getElementById('root')!).render(<StrictMode><App /></StrictMode>);
