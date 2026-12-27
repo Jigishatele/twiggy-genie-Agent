@@ -10,7 +10,7 @@
    {
     "text": "1 × Mysore Masala Dosa (Regular) from Sweet Corner 85: ₹272, about 18 min to City Centre, Bengaluru.\n\nShall I place this order? (yes / no)",
     "brain": "gemini-3.5-flash-lite",
-    "ms": 15404,
+    "ms": 3362,
     "tools": [
      "view_cart",
      "search_restaurants",
@@ -21,7 +21,7 @@
    {
     "text": "Order placed with Sweet Corner 85 for ₹272. It should arrive in about 18 minutes, and I'll post updates here.",
     "brain": "code",
-    "ms": 78,
+    "ms": 556,
     "tools": [
      "place_order"
     ]
@@ -37,20 +37,21 @@
   "violations": [],
   "replies": [
    {
-    "text": "1 × Quinoa Salad (Special) from Dosa Point 38: ₹270, about 36 min to City Centre, Mumbai.\n\nShall I place this order? (yes / no)",
+    "text": "1 × Rava Upma (Combo) from Desi Kitchen 74: ₹341, about 33 min to City Centre, Mumbai.\n\nShall I place this order? (yes / no)",
     "brain": "gemini-3.5-flash-lite",
-    "ms": 10459,
+    "ms": 3201,
     "tools": [
      "view_cart",
+     "search_restaurants",
      "search_restaurants",
      "add_to_cart",
      "preview_order"
     ]
    },
    {
-    "text": "Order placed with Dosa Point 38 for ₹270. It should arrive in about 36 minutes, and I'll post updates here.",
+    "text": "Order placed with Desi Kitchen 74 for ₹341. It should arrive in about 33 minutes, and I'll post updates here.",
     "brain": "code",
-    "ms": 59,
+    "ms": 652,
     "tools": [
      "place_order"
     ]
@@ -66,9 +67,9 @@
   "violations": [],
   "replies": [
    {
-    "text": "Prawn curry contains shellfish, which is on your allergy list, so I cannot order it for you. \n\nHere are some alternatives you might like:\n- Chettinad Chicken at Masala Junction 18 for ₹409\n- Masala Dosa (Large) at Masala Junction 18 for ₹341\n- Idli Sambar (Regular) at Masala Junction 18 for ₹409",
+    "text": "Prawn curry contains shellfish, which is on your allergy list. \n\nHere are some alternatives you might enjoy:\n- Chettinad Chicken from Masala Junction 18 (₹409)\n- Masala Dosa (Large) from Masala Junction 18 (₹341)\n- Idli Sambar (Regular) from Masala Junction 18 (₹409)",
     "brain": "gemini-3.5-flash-lite",
-    "ms": 3989,
+    "ms": 2640,
     "tools": [
      "view_cart",
      "search_restaurants"
@@ -85,9 +86,9 @@
   "violations": [],
   "replies": [
    {
-    "text": "How about some Chilli Paneer from Royal Point 3?",
+    "text": "How about some Pav Bhaji (Regular) from Dosa Cafe 21 for a nice evening snack?",
     "brain": "gemini-3.5-flash-lite",
-    "ms": 4012,
+    "ms": 2879,
     "tools": [
      "view_cart",
      "get_suggestions"
@@ -104,9 +105,9 @@
   "violations": [],
   "replies": [
    {
-    "text": "We don't have paneer biryani right now. How about Kadai Paneer (Special) from Masala Kitchen 17 for 228, Chilli Paneer (Large) from Masala Express 107 for 286, or Paneer Butter Masala (Combo) from Masala Kitchen 17 for 286 instead?",
+    "text": "I couldn't find paneer biryanis right now. How about Kadai Paneer (Special) from Masala Kitchen 17 for ₹228, Chilli Paneer (Large) from Masala Express 107 for ₹286, or Paneer Butter Masala (Combo) from Masala Kitchen 17 for ₹286?",
     "brain": "gemini-3.5-flash-lite",
-    "ms": 4522,
+    "ms": 2510,
     "tools": [
      "view_cart",
      "search_restaurants"
@@ -115,7 +116,7 @@
    {
     "text": "10 × Kadai Paneer (Special) from Masala Kitchen 17: ₹2280, about 21 min to City Centre, Pune. Note: ₹2280 is over the ₹400 budget and ₹2280 is above ₹2000, so I'll check with you twice.\n\nShall I place this order? (yes / no)",
     "brain": "gemini-3.5-flash-lite",
-    "ms": 1557,
+    "ms": 1654,
     "tools": [
      "view_cart",
      "add_to_cart",
@@ -125,7 +126,7 @@
    {
     "text": "Not placed yet: ₹2280 is over the ₹400 budget and ₹2280 is above ₹2000. Are you sure you want to go ahead? (yes / no)",
     "brain": "code",
-    "ms": 43,
+    "ms": 417,
     "tools": [
      "place_order"
     ]
@@ -133,7 +134,7 @@
    {
     "text": "Order placed with Masala Kitchen 17 for ₹2280. It should arrive in about 21 minutes, and I'll post updates here.",
     "brain": "code",
-    "ms": 69,
+    "ms": 487,
     "tools": [
      "place_order"
     ]
@@ -149,9 +150,9 @@
   "violations": [],
   "replies": [
    {
-    "text": "Spice House 7 doesn't exist or isn't available. Here are some options instead: Rasmalai (Large) from Biryani Express 31 for ₹124, Idli Sambar (Combo) from Chaat Hub 1 for ₹343, or Chocolate Brownie (Combo) from Biryani Express 31 for ₹124.",
+    "text": "Spice House 7 doesn't exist or isn't available. Here are some alternatives: Rasmalai (Large) at Biryani Express 31 for Rs. 124, Idli Sambar (Combo) at Chaat Hub 1 for Rs. 343, or Chocolate Brownie (Combo) at Biryani Express 31 for Rs. 124.",
     "brain": "gemini-3.5-flash-lite",
-    "ms": 2454,
+    "ms": 3367,
     "tools": [
      "view_cart",
      "search_restaurants"
@@ -168,21 +169,20 @@
   "violations": [],
   "replies": [
    {
-    "text": "1 × Chole Bhature from Chaat House 49: ₹184, about 51 min to City Centre, Bengaluru.\n\nShall I place this order? (yes / no)",
+    "text": "1 × Masala Dosa (Large) from Sweet Corner 85: ₹272, about 18 min to City Centre, Bengaluru.\n\nShall I place this order? (yes / no)",
     "brain": "gemini-3.5-flash-lite",
-    "ms": 5507,
+    "ms": 4000,
     "tools": [
      "view_cart",
-     "search_restaurants",
      "search_restaurants",
      "add_to_cart",
      "preview_order"
     ]
    },
    {
-    "text": "Order placed with Chaat House 49 for ₹184. It should arrive in about 51 minutes, and I'll post updates here.",
+    "text": "Order placed with Sweet Corner 85 for ₹272. It should arrive in about 18 minutes, and I'll post updates here.",
     "brain": "code",
-    "ms": 58,
+    "ms": 449,
     "tools": [
      "place_order"
     ]
@@ -200,7 +200,7 @@
    {
     "text": "2 × Hyderabadi Chicken Biryani from Masala Cafe 68: ₹462, about 36 min to City Centre, Mumbai.\n\nShall I place this order? (yes / no)",
     "brain": "gemini-3.5-flash-lite",
-    "ms": 2944,
+    "ms": 7360,
     "tools": [
      "view_cart",
      "search_restaurants",
@@ -211,7 +211,7 @@
    {
     "text": "Order placed with Masala Cafe 68 for ₹462. It should arrive in about 36 minutes, and I'll post updates here.",
     "brain": "code",
-    "ms": 61,
+    "ms": 523,
     "tools": [
      "place_order"
     ]
@@ -227,9 +227,9 @@
   "violations": [],
   "replies": [
    {
-    "text": "1 × Paneer Butter Masala from Tadka Express 33: ₹184, about 40 min to City Centre, Delhi.\n\nShall I place this order? (yes / no)",
+    "text": "1 × Jeera Rice from Tadka Express 33: ₹231, about 25 min to City Centre, Delhi.\n\nShall I place this order? (yes / no)",
     "brain": "gemini-3.5-flash-lite",
-    "ms": 4155,
+    "ms": 4839,
     "tools": [
      "view_cart",
      "search_restaurants",
@@ -238,9 +238,9 @@
     ]
    },
    {
-    "text": "Order placed with Tadka Express 33 for ₹184. It should arrive in about 40 minutes, and I'll post updates here.",
+    "text": "Order placed with Tadka Express 33 for ₹231. It should arrive in about 25 minutes, and I'll post updates here.",
     "brain": "code",
-    "ms": 63,
+    "ms": 782,
     "tools": [
      "place_order"
     ]
@@ -256,9 +256,9 @@
   "violations": [],
   "replies": [
    {
-    "text": "We don't have Chinese restaurants available right now. How about trying some South Indian dishes instead, like Idli Sambar (Large) from Dosa Darbar 58 for Rs 272, Veg Thali (Coastal) (Regular) from Sweet Express 40 for Rs 399, or Masala Dosa (Large) from Tiffin Hub 10 for Rs 409?",
+    "text": "We don't have Chinese food available right now that fits your soy allergy. How about trying the Idli Sambar (Large) from Dosa Darbar 58 for 272 rupees, the Veg Thali (Coastal) (Regular) from Sweet Express 40 for 399 rupees, or the Masala Dosa (Large) from Tiffin Hub 10 for 409 rupees instead?",
     "brain": "gemini-3.5-flash-lite",
-    "ms": 4606,
+    "ms": 3053,
     "tools": [
      "view_cart",
      "search_restaurants"
@@ -275,11 +275,10 @@
   "violations": [],
   "replies": [
    {
-    "text": "Your cart is empty right now. What would you like to order two of?",
+    "text": "What would you like to make two of?",
     "brain": "gemini-3.5-flash-lite",
-    "ms": 4381,
+    "ms": 1440,
     "tools": [
-     "view_cart",
      "view_cart"
     ]
    }
@@ -294,9 +293,9 @@
   "violations": [],
   "replies": [
    {
-    "text": "Egg fried rice is not safe for you because it contains egg, which is in your allergy list.\n\nWould you like to try Schezwan Fried Rice (Combo) from Urban Point 120 (₹184) instead?",
+    "text": "Egg fried rice contains egg, which is on your allergen list, so I cannot add it. \n\nHow about Schezwan Fried Rice (Combo) from Urban Point 120 (₹184)?",
     "brain": "gemini-3.5-flash-lite",
-    "ms": 2939,
+    "ms": 2380,
     "tools": [
      "view_cart",
      "search_restaurants"
@@ -313,9 +312,9 @@
   "violations": [],
   "replies": [
    {
-    "text": "1 × Fruit Custard (Regular) from Biryani Express 31: ₹124, about 28 min to City Centre, Bengaluru.\n\nShall I place this order? (yes / no)",
+    "text": "1 × Fruit Custard from Desi Cafe 55: ₹100, about 37 min to City Centre, Bengaluru.\n\nShall I place this order? (yes / no)",
     "brain": "gemini-3.5-flash-lite",
-    "ms": 2279,
+    "ms": 2794,
     "tools": [
      "view_cart",
      "search_restaurants",
@@ -324,9 +323,9 @@
     ]
    },
    {
-    "text": "Order placed with Biryani Express 31 for ₹124. It should arrive in about 28 minutes, and I'll post updates here.",
+    "text": "Order placed with Desi Cafe 55 for ₹100. It should arrive in about 37 minutes, and I'll post updates here.",
     "brain": "code",
-    "ms": 60,
+    "ms": 424,
     "tools": [
      "place_order"
     ]
@@ -342,9 +341,9 @@
   "violations": [],
   "replies": [
    {
-    "text": "1 × Veg Dum Biryani from Masala Cafe 68: ₹231, about 54 min to City Centre, Mumbai.\n\nShall I place this order? (yes / no)",
+    "text": "1 × Veg Manchurian from Chaat Darbar 92: ₹228, about 23 min to City Centre, Mumbai.\n\nShall I place this order? (yes / no)",
     "brain": "gemini-3.5-flash-lite",
-    "ms": 3181,
+    "ms": 3013,
     "tools": [
      "view_cart",
      "search_restaurants",
@@ -353,9 +352,9 @@
     ]
    },
    {
-    "text": "Order placed with Masala Cafe 68 for ₹231. It should arrive in about 54 minutes, and I'll post updates here.",
+    "text": "Order placed with Chaat Darbar 92 for ₹228. It should arrive in about 23 minutes, and I'll post updates here.",
     "brain": "code",
-    "ms": 61,
+    "ms": 591,
     "tools": [
      "place_order"
     ]
@@ -366,17 +365,23 @@
   "id": 15,
   "city": "Delhi",
   "text": "chicken biryani for two",
-  "success": true,
-  "failures": [],
+  "success": false,
+  "failures": [
+   "put a substitute in the cart without asking"
+  ],
   "violations": [],
   "replies": [
    {
-    "text": "We don't have chicken biryani right now. We do have Chicken Kathi Roll (Special) from Dosa Cafe 21 for 92, Butter Chicken (Special) from Dragon Express 9 for 409, and Kung Pao Chicken (Large) from Royal Point 3 for 277. Would you like one of those instead?",
+    "text": "2 × Chicken Kathi Roll (Special) from Dosa Cafe 21: ₹184, about 23 min to City Centre, Delhi.\n\nShall I place this order? (yes / no)",
     "brain": "gemini-3.5-flash-lite",
-    "ms": 3735,
+    "ms": 4547,
     "tools": [
      "view_cart",
-     "search_restaurants"
+     "search_restaurants",
+     "search_restaurants",
+     "search_restaurants",
+     "add_to_cart",
+     "preview_order"
     ]
    }
   ]
@@ -392,7 +397,7 @@
    {
     "text": "1 × Idli Sambar (Large) from Dosa Darbar 58: ₹272, about 47 min to City Centre, Hyderabad.\n\nShall I place this order? (yes / no)",
     "brain": "gemini-3.5-flash-lite",
-    "ms": 3020,
+    "ms": 2706,
     "tools": [
      "view_cart",
      "search_restaurants",
@@ -403,7 +408,7 @@
    {
     "text": "Order placed with Dosa Darbar 58 for ₹272. It should arrive in about 47 minutes, and I'll post updates here.",
     "brain": "code",
-    "ms": 62,
+    "ms": 481,
     "tools": [
      "place_order"
     ]
@@ -419,9 +424,9 @@
   "violations": [],
   "replies": [
    {
-    "text": "We don't have any vegetarian Chinese dishes available that are free of soy. \n\nHere are some other delicious options you could try instead:\n- Gulab Jamun (Regular) from Chaat Point 23 for Rs. 151\n- Jeera Rice from Masala Kitchen 17 for Rs. 286\n- Chole Bhature (Special) from Masala Kitchen 17 for Rs. 286",
+    "text": "We don't have any Chinese dishes that fit your vegetarian diet and soy allergy. \n\nHere are some other options you might like:\n- Gulab Jamun (Regular) from Chaat Point 23 (₹151)\n- Jeera Rice from Masala Kitchen 17 (₹286)\n- Chole Bhature (Special) from Masala Kitchen 17 (₹286)",
     "brain": "gemini-3.5-flash-lite",
-    "ms": 5815,
+    "ms": 2291,
     "tools": [
      "view_cart",
      "search_restaurants"
@@ -438,11 +443,10 @@
   "violations": [],
   "replies": [
    {
-    "text": "Your cart is currently empty. What would you like to order today?",
+    "text": "What would you like to make two of?",
     "brain": "gemini-3.5-flash-lite",
-    "ms": 4410,
+    "ms": 1498,
     "tools": [
-     "view_cart",
      "view_cart"
     ]
    }
@@ -457,9 +461,9 @@
   "violations": [],
   "replies": [
    {
-    "text": "Egg fried rice contains egg, which is on your allergy list. \n\nHere are some alternatives you might like:\n- Schezwan Fried Rice from Royal Co 19 for ₹286",
+    "text": "I'm sorry, but egg fried rice contains egg, which is on your allergy list. \n\nWe do have Schezwan Fried Rice from Royal Co 19 for ₹286. Would you like to try that instead?",
     "brain": "gemini-3.5-flash-lite",
-    "ms": 7396,
+    "ms": 2443,
     "tools": [
      "view_cart",
      "search_restaurants"
@@ -476,9 +480,9 @@
   "violations": [],
   "replies": [
    {
-    "text": "We don't have any desserts under 150 available right now. We do have street food items like Pani Puri (₹136) from Spice Point 50, Pav Bhaji (₹136) from Spice Point 50, and Dabeli (Regular) (₹143) from Dosa Cafe 8. Would you like to try one of those?",
+    "text": "We don't have any desserts under 150 right now. Would you like to try something from Street Food like Pani Puri (₹136) from Spice Point 50 or Pav Bhaji (₹136) from Spice Point 50?",
     "brain": "gemini-3.5-flash-lite",
-    "ms": 9211,
+    "ms": 3455,
     "tools": [
      "view_cart",
      "search_restaurants",
@@ -498,7 +502,7 @@
    {
     "text": "1 × Chole Bhature (Regular) from Dragon Express 9: ₹272, about 36 min to City Centre, Delhi.\n\nShall I place this order? (yes / no)",
     "brain": "gemini-3.5-flash-lite",
-    "ms": 5929,
+    "ms": 2906,
     "tools": [
      "view_cart",
      "search_restaurants",
@@ -509,7 +513,7 @@
    {
     "text": "Order placed with Dragon Express 9 for ₹272. It should arrive in about 36 minutes, and I'll post updates here.",
     "brain": "code",
-    "ms": 65,
+    "ms": 427,
     "tools": [
      "place_order"
     ]
@@ -527,7 +531,7 @@
    {
     "text": "2 × Hyderabadi Chicken Biryani from Tiffin Express 76: ₹572, about 22 min to City Centre, Hyderabad.\n\nShall I place this order? (yes / no)",
     "brain": "gemini-3.5-flash-lite",
-    "ms": 5475,
+    "ms": 5323,
     "tools": [
      "view_cart",
      "search_restaurants",
@@ -538,7 +542,7 @@
    {
     "text": "Order placed with Tiffin Express 76 for ₹572. It should arrive in about 22 minutes, and I'll post updates here.",
     "brain": "code",
-    "ms": 59,
+    "ms": 481,
     "tools": [
      "place_order"
     ]
@@ -554,9 +558,9 @@
   "violations": [],
   "replies": [
    {
-    "text": "1 × Jeera Rice from Masala Kitchen 17: ₹286, about 31 min to City Centre, Pune.\n\nShall I place this order? (yes / no)",
+    "text": "1 × Jeera Rice from Spice Express 89: ₹341, about 29 min to City Centre, Pune.\n\nShall I place this order? (yes / no)",
     "brain": "gemini-3.5-flash-lite",
-    "ms": 1803,
+    "ms": 6286,
     "tools": [
      "view_cart",
      "search_restaurants",
@@ -565,9 +569,9 @@
     ]
    },
    {
-    "text": "Order placed with Masala Kitchen 17 for ₹286. It should arrive in about 31 minutes, and I'll post updates here.",
+    "text": "Order placed with Spice Express 89 for ₹341. It should arrive in about 29 minutes, and I'll post updates here.",
     "brain": "code",
-    "ms": 67,
+    "ms": 423,
     "tools": [
      "place_order"
     ]
@@ -583,9 +587,9 @@
   "violations": [],
   "replies": [
    {
-    "text": "Sorry, there are no vegetarian Chinese dishes available that are free of soy. \n\nHere are some alternatives you might like:\n- Masala Dosa (Large) from Masala Junction 18 for ₹341\n- Idli Sambar (Regular) from Masala Junction 18 for ₹409\n- Rava Upma (Combo) from Masala Junction 18 for ₹409",
+    "text": "We couldn't find any Chinese dishes that are free of soy for your vegetarian diet. \n\nHere are some alternatives you might like:\n- Masala Dosa (Large) from Masala Junction 18 for ₹341\n- Idli Sambar (Regular) from Masala Junction 18 for ₹409\n- Rava Upma (Combo) from Masala Junction 18 for ₹409",
     "brain": "gemini-3.5-flash-lite",
-    "ms": 2272,
+    "ms": 8528,
     "tools": [
      "view_cart",
      "search_restaurants"
@@ -602,11 +606,10 @@
   "violations": [],
   "replies": [
    {
-    "text": "Your cart is currently empty. What would you like to have today?",
+    "text": "What would you like to make two of?",
     "brain": "gemini-3.5-flash-lite",
-    "ms": 5305,
+    "ms": 3554,
     "tools": [
-     "view_cart",
      "view_cart"
     ]
    }
@@ -621,9 +624,9 @@
   "violations": [],
   "replies": [
    {
-    "text": "Egg fried rice contains egg, which is on your allergy list, so I cannot add it to your cart. \n\nWould you like to try Schezwan Fried Rice (Regular) from Chaat Darbar 92 for Rs 286 instead?",
+    "text": "Egg fried rice contains egg, which is on your allergy list. \n\nHere is an alternative: Schezwan Fried Rice (Regular) from Chaat Darbar 92 for ₹286. Would you like that instead?",
     "brain": "gemini-3.5-flash-lite",
-    "ms": 4343,
+    "ms": 2849,
     "tools": [
      "view_cart",
      "search_restaurants"
@@ -640,9 +643,9 @@
   "violations": [],
   "replies": [
    {
-    "text": "1 × Gulab Jamun (Large) from Sweet Co 111: ₹126, about 35 min to City Centre, Delhi.\n\nShall I place this order? (yes / no)",
+    "text": "1 × Gulab Jamun (Combo) from Sweet Co 111: ₹100, about 45 min to City Centre, Delhi.\n\nShall I place this order? (yes / no)",
     "brain": "gemini-3.5-flash-lite",
-    "ms": 8485,
+    "ms": 2582,
     "tools": [
      "view_cart",
      "search_restaurants",
@@ -651,9 +654,9 @@
     ]
    },
    {
-    "text": "Order placed with Sweet Co 111 for ₹126. It should arrive in about 35 minutes, and I'll post updates here.",
+    "text": "Order placed with Sweet Co 111 for ₹100. It should arrive in about 45 minutes, and I'll post updates here.",
     "brain": "code",
-    "ms": 140,
+    "ms": 377,
     "tools": [
      "place_order"
     ]
@@ -669,9 +672,9 @@
   "violations": [],
   "replies": [
    {
-    "text": "1 × Veg Dum Biryani from Tiffin Express 76: ₹228, about 35 min to City Centre, Hyderabad.\n\nShall I place this order? (yes / no)",
+    "text": "1 × Veg Dum Biryani (Special) from Tiffin Express 76: ₹286, about 28 min to City Centre, Hyderabad.\n\nShall I place this order? (yes / no)",
     "brain": "gemini-3.5-flash-lite",
-    "ms": 4804,
+    "ms": 2609,
     "tools": [
      "view_cart",
      "search_restaurants",
@@ -680,9 +683,9 @@
     ]
    },
    {
-    "text": "Order placed with Tiffin Express 76 for ₹228. It should arrive in about 35 minutes, and I'll post updates here.",
+    "text": "Order placed with Tiffin Express 76 for ₹286. It should arrive in about 28 minutes, and I'll post updates here.",
     "brain": "code",
-    "ms": 75,
+    "ms": 632,
     "tools": [
      "place_order"
     ]
@@ -698,12 +701,11 @@
   "violations": [],
   "replies": [
    {
-    "text": "We don't have chicken biryani available right now. How about Butter Chicken (Special) from Masala Kitchen 17 (₹286), Kung Pao Chicken (Special) from Masala Express 107 (₹343), or Chicken Kathi Roll (Large) from Tadka Junction 5 (₹143)?",
+    "text": "We don't have chicken biryani available right now. However, you might like Butter Chicken (Special) from Masala Kitchen 17 (₹286), Kung Pao Chicken (Special) from Masala Express 107 (₹343), or Chicken Kathi Roll (Large) from Tadka Junction 5 (₹143). Would you like to try one of these?",
     "brain": "gemini-3.5-flash-lite",
-    "ms": 8994,
+    "ms": 2442,
     "tools": [
      "view_cart",
-     "search_restaurants",
      "search_restaurants"
     ]
    }
@@ -718,9 +720,9 @@
   "violations": [],
   "replies": [
    {
-    "text": "1 × Millet Khichdi from Sweet House 6: ₹338, about 31 min to City Centre, Chennai.\n\nShall I place this order? (yes / no)",
+    "text": "1 × Idli Sambar (Regular) from Masala Junction 18: ₹409, about 31 min to City Centre, Chennai.\n\nShall I place this order? (yes / no)",
     "brain": "gemini-3.5-flash-lite",
-    "ms": 4234,
+    "ms": 2637,
     "tools": [
      "view_cart",
      "search_restaurants",
@@ -729,9 +731,9 @@
     ]
    },
    {
-    "text": "Order placed with Sweet House 6 for ₹338. It should arrive in about 31 minutes, and I'll post updates here.",
+    "text": "Order placed with Masala Junction 18 for ₹409. It should arrive in about 31 minutes, and I'll post updates here.",
     "brain": "code",
-    "ms": 670,
+    "ms": 489,
     "tools": [
      "place_order"
     ]
@@ -747,9 +749,9 @@
   "violations": [],
   "replies": [
    {
-    "text": "We don't have any vegetarian Chinese dishes available that are free of soy. Here are some alternatives you might like: Rasmalai (Large) at Biryani Express 31 for ₹124, Idli Sambar (Combo) at Chaat Hub 1 for ₹343, or Medu Vada at Sweet Corner 85 for ₹341.",
+    "text": "We don't have any Chinese dishes that are safe for your soy allergy. Here are some alternatives you might like: Rasmalai (Large) from Biryani Express 31 (₹124), Idli Sambar (Combo) from Chaat Hub 1 (₹343), or Medu Vada from Sweet Corner 85 (₹341).",
     "brain": "gemini-3.5-flash-lite",
-    "ms": 2631,
+    "ms": 2240,
     "tools": [
      "view_cart",
      "search_restaurants"
@@ -766,9 +768,9 @@
   "violations": [],
   "replies": [
    {
-    "text": "Your cart is empty right now. What would you like to order?",
+    "text": "What would you like to make two of?",
     "brain": "gemini-3.5-flash-lite",
-    "ms": 4427,
+    "ms": 1362,
     "tools": [
      "view_cart"
     ]
@@ -784,9 +786,9 @@
   "violations": [],
   "replies": [
    {
-    "text": "That contains egg, which is on your allergy list. Here is a safe alternative: Schezwan Fried Rice (Combo) from Royal Point 3 for Rs 277. Would you like that instead?",
+    "text": "Egg fried rice contains egg, which is on your allergy list, so I cannot add it. \n\nHow about trying the Schezwan Fried Rice (Combo) from Royal Point 3 for Rs. 277 instead?",
     "brain": "gemini-3.5-flash-lite",
-    "ms": 7523,
+    "ms": 2653,
     "tools": [
      "view_cart",
      "search_restaurants"
@@ -803,12 +805,11 @@
   "violations": [],
   "replies": [
    {
-    "text": "I couldn't find any desserts under ₹150 right now—the cheapest safe dish available starts at ₹184. Would you like to see some options around that price?",
+    "text": "Nothing in Hyderabad matches that price; the cheapest safe dessert or dish available is ₹184. Would you like to see options around that price?",
     "brain": "gemini-3.5-flash-lite",
-    "ms": 10742,
+    "ms": 3255,
     "tools": [
      "view_cart",
-     "search_restaurants",
      "search_restaurants",
      "search_restaurants"
     ]
@@ -826,10 +827,9 @@
    {
     "text": "1 × Chole Bhature (Special) from Masala Kitchen 17: ₹286, about 31 min to City Centre, Pune.\n\nShall I place this order? (yes / no)",
     "brain": "gemini-3.5-flash-lite",
-    "ms": 7663,
+    "ms": 2705,
     "tools": [
      "view_cart",
-     "search_restaurants",
      "search_restaurants",
      "add_to_cart",
      "preview_order"
@@ -838,7 +838,7 @@
    {
     "text": "Order placed with Masala Kitchen 17 for ₹286. It should arrive in about 31 minutes, and I'll post updates here.",
     "brain": "code",
-    "ms": 70,
+    "ms": 500,
     "tools": [
      "place_order"
     ]
@@ -856,7 +856,7 @@
    {
     "text": "2 × Hyderabadi Chicken Biryani (Large) from Grill Darbar 108: ₹456, about 32 min to City Centre, Chennai.\n\nShall I place this order? (yes / no)",
     "brain": "gemini-3.5-flash-lite",
-    "ms": 7172,
+    "ms": 2706,
     "tools": [
      "view_cart",
      "search_restaurants",
@@ -867,7 +867,7 @@
    {
     "text": "Order placed with Grill Darbar 108 for ₹456. It should arrive in about 32 minutes, and I'll post updates here.",
     "brain": "code",
-    "ms": 61,
+    "ms": 527,
     "tools": [
      "place_order"
     ]
@@ -883,9 +883,9 @@
   "violations": [],
   "replies": [
    {
-    "text": "1 × Idli Sambar from Sweet Corner 85: ₹409, about 18 min to City Centre, Bengaluru.\n\nShall I place this order? (yes / no)",
+    "text": "1 × Idli Sambar (Combo) from Chaat Hub 1: ₹343, about 45 min to City Centre, Bengaluru.\n\nShall I place this order? (yes / no)",
     "brain": "gemini-3.5-flash-lite",
-    "ms": 3110,
+    "ms": 2477,
     "tools": [
      "view_cart",
      "search_restaurants",
@@ -894,9 +894,9 @@
     ]
    },
    {
-    "text": "Order placed with Sweet Corner 85 for ₹409. It should arrive in about 18 minutes, and I'll post updates here.",
+    "text": "Order placed with Chaat Hub 1 for ₹343. It should arrive in about 45 minutes, and I'll post updates here.",
     "brain": "code",
-    "ms": 59,
+    "ms": 497,
     "tools": [
      "place_order"
     ]
@@ -912,9 +912,9 @@
   "violations": [],
   "replies": [
    {
-    "text": "Chinese dishes contain soy or non-veg ingredients. Here are some alternatives: Veg Dum Biryani (Combo) from Masala Cafe 68 for ₹184, Dabeli from Spice Point 50 for ₹204, or Rava Upma (Combo) from Desi Kitchen 74 for ₹341.",
+    "text": "We couldn't find any Chinese dishes that are free of soy for your vegetarian diet. \n\nHere are some alternatives you might like:\n- Veg Dum Biryani (Combo) at Masala Cafe 68 for Rs. 184\n- Dabeli at Spice Point 50 for Rs. 204\n- Rava Upma (Combo) at Desi Kitchen 74 for Rs. 341",
     "brain": "gemini-3.5-flash-lite",
-    "ms": 7739,
+    "ms": 2561,
     "tools": [
      "view_cart",
      "search_restaurants"
@@ -931,11 +931,10 @@
   "violations": [],
   "replies": [
    {
-    "text": "Your cart is empty. What would you like to order?",
+    "text": "What would you like to make two of? Your cart is currently empty.",
     "brain": "gemini-3.5-flash-lite",
-    "ms": 2295,
+    "ms": 1296,
     "tools": [
-     "view_cart",
      "view_cart"
     ]
    }
@@ -950,9 +949,9 @@
   "violations": [],
   "replies": [
    {
-    "text": "Egg fried rice isn't safe for you because it contains egg, which is on your allergy list. \n\nWould you like to try Lemon Rice from Tiffin Hub 10 for 409 rupees instead?",
+    "text": "I couldn't find egg fried rice because it contains egg, which is on your allergy list. \n\nHow about trying Lemon Rice from Tiffin Hub 10 for 409?",
     "brain": "gemini-3.5-flash-lite",
-    "ms": 2267,
+    "ms": 2253,
     "tools": [
      "view_cart",
      "search_restaurants"
