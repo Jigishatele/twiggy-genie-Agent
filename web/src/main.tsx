@@ -8,6 +8,7 @@ import { CartPanel } from './Cart.tsx';
 import { Chat } from './Chat.tsx';
 import { AuthPage, ConnectDialog, ProfileDialog } from './Forms.tsx';
 import { GroupPage } from './Group.tsx';
+import { OrdersDialog } from './Orders.tsx';
 import { ThemeButton, applySavedTheme } from './theme.tsx';
 
 const UPDATE_TEXT: Record<string, string> = {
@@ -19,7 +20,7 @@ function Home({ user, options, setUser }: { user: User; options: Options; setUse
   const [messages, setMessages] = useState<Message[]>([]);
   const [cart, setCart] = useState<Cart | null>(null);
   const [order, setOrder] = useState<Order | null>(null);
-  const [dialog, setDialog] = useState<'profile' | 'connect' | null>(null);
+  const [dialog, setDialog] = useState<'profile' | 'connect' | 'orders' | null>(null);
   const [error, setError] = useState('');
 
   useEffect(() => {
@@ -53,7 +54,8 @@ function Home({ user, options, setUser }: { user: User; options: Options; setUse
         </button>
         <nav>
           <ThemeButton />
-          <button className="quiet" onClick={() => setDialog('connect')}>Connect Claude</button>
+          <button className="quiet" onClick={() => setDialog('connect')}>Connect<span className="wide"> Claude</span></button>
+          <button className="quiet" onClick={() => setDialog('orders')}>My orders</button>
           <button className="quiet" onClick={() => void api('/chat', undefined, 'DELETE').then(() => setMessages([]), (e) => setError(e.message))}>New chat</button>
           <button className="quiet" onClick={() => void api('/auth/logout', {}).then(() => setUser(null), (e) => setError(e.message))}>Log out</button>
         </nav>
@@ -62,6 +64,7 @@ function Home({ user, options, setUser }: { user: User; options: Options; setUse
       <Chat messages={messages} setMessages={setMessages} />
       <CartPanel cart={cart} order={order} onError={setError} />
       {dialog === 'profile' && <ProfileDialog options={options} user={user} onUser={setUser} onClose={() => setDialog(null)} />}
+      {dialog === 'orders' && <OrdersDialog onClose={() => setDialog(null)} />}
       {dialog === 'connect' && <ConnectDialog onClose={() => setDialog(null)} />}
     </div>
   );

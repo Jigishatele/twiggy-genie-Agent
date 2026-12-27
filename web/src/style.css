@@ -142,6 +142,8 @@ dialog::backdrop { background: #0c1f15a6; }
 dialog[open], dialog form { display: grid; gap: 0.95rem; } dialog header { display: flex; justify-content: space-between; align-items: center; }
 pre { background: var(--ground); padding: 0.8rem; border-radius: 10px; font-size: 0.78rem; overflow-x: auto; }
 
+.orders li { padding: 0.7rem 0; border-top: 1px solid var(--line); display: grid; gap: 0.15rem; } .orders li > p:first-child { display: flex; justify-content: space-between; gap: 1rem; }
+
 .group { max-width: 960px; margin: 0 auto; padding: 1.5rem 1.2rem 3rem; display: grid; gap: 1.1rem; }
 .status { min-height: 1.5em; font-weight: 550; }
 .split { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 1.8rem; align-items: start; }
@@ -151,7 +153,7 @@ pre { background: var(--ground); padding: 0.8rem; border-radius: 10px; font-size
   .auth, .split { grid-template-columns: minmax(0, 1fr); } .auth .card { max-height: none; }
   .pitch { padding-bottom: 0.5rem; } .pitch blockquote { display: none; }
   .app { grid-template: auto auto auto minmax(0, 1fr) / minmax(0, 1fr); }
-  .top { flex-wrap: wrap; gap: 0.5rem; padding: 0.6rem 0.9rem; } .guard { order: 3; width: 100%; overflow-x: auto; } .top nav { gap: 0; } .top .quiet { padding: 0.35rem; font-size: 0.82rem; white-space: nowrap; }
+  .top { flex-wrap: wrap; gap: 0.5rem; padding: 0.6rem 0.9rem; } .guard { order: 3; width: 100%; overflow-x: auto; } .top nav { gap: 0; } .top .wide { display: none; } .top .quiet { padding: 0.35rem; font-size: 0.82rem; white-space: nowrap; }
   .side { grid-row: 3; max-height: 38dvh; padding: 0.7rem 0.9rem 0; gap: 0.6rem; } .chat { grid-row: 4; }
   .tracker { padding: 0.7rem 0.9rem; gap: 0.35rem; } .tracker .quiet { padding: 0.2rem 0.6rem; }
   .tracker ol { display: flex; gap: 0.3rem; align-items: center; } .tracker li { padding-left: 1rem; min-height: 1.5em; }

@@ -13,5 +13,5 @@ export function ThemeButton() {
     localStorage.setItem('theme', other);
     setTheme(other);
   };
-  return <button type="button" className="quiet" onClick={change}>{other === 'dark' ? 'Dark mode' : 'Light mode'}</button>;
+  return <button type="button" className="quiet" onClick={change}>{other === 'dark' ? 'Dark' : 'Light'}<span className="wide"> mode</span></button>;
 }

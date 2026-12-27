@@ -2,7 +2,7 @@ export interface User { id: string; email: string | null; name: string; city: st
 export interface CartItem { dish_id: string; name: string; quantity: number; unit_price: number; line_total: number; veg_type: string; spice_level: number; added_by: string }
 export interface Cart { restaurant: { id: string; name: string } | null; items: CartItem[]; total: number; eta_minutes: number | null; budget: number | null; over_budget: boolean; share_code: string | null }
 export interface Preview { confirmation_id: string; restaurant: { name: string }; items: CartItem[]; total: number; address: string; eta_minutes: number; warnings: string[] }
-export interface Order { order_id: string; status: string; restaurant: { name: string }; total: number; eta_minutes: number; can_cancel: boolean; items: { name: string; quantity: number }[] }
+export interface Order { order_id: string; status: string; restaurant: { name: string }; total: number; eta_minutes: number; placed_at: string; can_cancel: boolean; items: { name: string; quantity: number }[] }
 export interface Trace { name: string; args: Record<string, unknown>; ok?: boolean; summary?: string; ms?: number }
 export interface Message { role: 'user' | 'assistant' | 'update'; text: string; tools?: Trace[]; preview?: Preview; notice?: string }
 export interface Options { cities: string[]; diets: string[]; allergens: string[]; model: string }
