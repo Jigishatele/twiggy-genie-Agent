@@ -192,3 +192,14 @@ def test_users_cannot_see_or_cancel_each_others_orders(app):
     assert b.call("track_order", order_id=order_id)["error"]["code"] == "ORDER_NOT_FOUND"
     assert b.call("cancel_order", order_id=order_id)["error"]["code"] == "ORDER_NOT_FOUND"
     assert a.call("track_order", order_id=order_id)["status"] == "PLACED"
+
+
+def test_a_forged_forwarded_address_does_not_dodge_the_login_limit(start):
+    app = start()
+    body = {"email": "nobody@example.com", "password": "wrong-password"}
+    attempts = [
+        app.client.post("/api/auth/login", json=body, headers={"CF-Connecting-IP": "198.51.100.7", "X-Forwarded-For": f"203.0.113.{i}"}).status_code
+        for i in range(62)  # over two minutes' worth, so a minute turning over halfway does not matter
+    ]
+    assert attempts.count(429) >= 2 and attempts.count(401) >= 30
+    assert app.http("/api/auth/login", body).status_code == 401  # someone else is not locked out

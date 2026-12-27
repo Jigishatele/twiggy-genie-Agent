@@ -74,7 +74,8 @@ def rate_limit(per_minute: int) -> Callable:
         if minute != window:
             window = minute
             hits.clear()
-        address = request.client.host if request.client else ""
+        # Render's proxy sets this header and rejects a forged one. X-Forwarded-For can be faked by the caller.
+        address = request.headers.get("cf-connecting-ip") or (request.client.host if request.client else "")
         hits[address] += 1
         if hits[address] > per_minute:
             raise AppError("RATE_LIMITED", "Too many requests. Try again in a minute.", 429)
