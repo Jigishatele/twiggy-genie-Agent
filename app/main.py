@@ -164,8 +164,14 @@ def create_app(database_url: str, llm: Llm | None, port: int, stage_seconds: flo
         return {"user": public_profile(updated)}
 
     @app.post("/api/tokens", status_code=201)
-    def create_token(user: SignedIn):
-        return {"token": auth.issue_token(user.id)}
+    def create_token(request: Request, user: SignedIn):
+        return {"token": auth.issue_app_token(user.id, token_of(request))}
+
+    @app.delete("/api/tokens")
+    def cancel_tokens(request: Request, user: SignedIn):
+        """Every token of this user stops working, except the one making this request."""
+        auth.revoke_other_tokens(user.id, token_of(request))
+        return {"ok": True}
 
     @app.get("/api/options")
     def options():

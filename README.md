@@ -34,7 +34,7 @@ curl -X POST http://localhost:3000/api/eval/token \
 # {"token":"twg_..."}
 ```
 
-Each call creates a new user. The token works as the bearer token for `/mcp` and for the whole API. Signed-in users can create one for themselves under **Connect Claude** in the web app.
+Each call creates a new user. The token works as the bearer token for `/mcp` and for the whole API. Signed-in users can create one for themselves under **Connect Claude** in the web app. Those last 1 day, and **Cancel all tokens** stops them at once.
 
 ## Connect an MCP client
 

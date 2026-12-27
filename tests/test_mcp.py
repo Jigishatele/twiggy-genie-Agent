@@ -1,5 +1,7 @@
 import re
 import sqlite3
+from datetime import datetime, timedelta, timezone
+from hashlib import sha256
 
 import pytest
 
@@ -17,6 +19,30 @@ def test_missing_or_bad_tokens_get_401(app, token):
     response = app.http("/mcp", {"jsonrpc": "2.0", "id": 1, "method": "tools/list"}, token)
     assert response.status_code == 401
     assert response.headers["www-authenticate"].startswith("Bearer")
+
+
+def test_app_tokens_last_one_day_cannot_renew_themselves_and_can_be_cancelled(app, database_url):
+    def create(token: str) -> str:
+        return app.http("/api/tokens", {}, token).json()["token"]
+
+    def expiry(token: str) -> datetime:
+        with sqlite3.connect(database_url.removeprefix("sqlite:///")) as db:
+            [text] = db.execute("SELECT expires_at FROM tokens WHERE token_hash = ?", [sha256(token.encode()).hexdigest()]).fetchone()
+        return datetime.fromisoformat(text).replace(tzinfo=timezone.utc)
+
+    def status(token: str) -> int:
+        return app.http("/api/me", token=token).status_code
+
+    session, stranger = app.eval_token(), app.eval_token()
+    leaked = create(session)
+    renewed = create(leaked)
+    assert timedelta(hours=23) < expiry(leaked) - datetime.now(timezone.utc) <= timedelta(days=1)
+    assert expiry(renewed) == expiry(leaked)
+    assert app.mcp(leaked).call("view_cart")["items"] == []
+
+    assert app.http("/api/tokens", token=session, method="DELETE").status_code == 200
+    assert [status(token) for token in (leaked, renewed, session, stranger)] == [401, 401, 200, 200]
+    assert app.http("/mcp", {"jsonrpc": "2.0", "id": 1, "method": "tools/list"}, leaked).status_code == 401
 
 
 def test_a_deployed_host_name_is_accepted(app):

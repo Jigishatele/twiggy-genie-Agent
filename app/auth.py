@@ -3,7 +3,7 @@
 import hashlib
 import hmac
 import secrets
-from datetime import timedelta
+from datetime import datetime, timedelta
 from typing import Annotated
 
 from pydantic import BaseModel, Field, StringConstraints
@@ -15,6 +15,7 @@ from .domain import AppError, Diet, normalize_allergens, resolve_city
 from .models import Token, User, new_id, now
 
 SESSION_DAYS = 30
+APP_TOKEN_DAYS = 1  # tokens a user creates for Claude, Cursor and other MCP clients
 
 Email = Annotated[str, StringConstraints(strip_whitespace=True, to_lower=True, max_length=200, pattern=r"^[^@\s]+@[^@\s]+\.[^@\s]+$")]
 AllergenNames = Annotated[list[Annotated[str, StringConstraints(max_length=40)]], Field(max_length=20)]
@@ -103,11 +104,21 @@ class Auth:
             db.execute(update(User).where(User.id == user_id).values(**_profile_columns(profile)))
         return self.user_by_id(user_id)
 
-    def issue_token(self, user_id: str) -> str:
+    def issue_token(self, user_id: str, expires_at: datetime | None = None) -> str:
         token = f"twg_{secrets.token_urlsafe(32)}"
         with self.sessions.begin() as db:
-            db.add(Token(token_hash=_sha256(token), user_id=user_id, expires_at=now() + timedelta(days=SESSION_DAYS)))
+            db.add(Token(token_hash=_sha256(token), user_id=user_id, expires_at=expires_at or now() + timedelta(days=SESSION_DAYS)))
         return token
+
+    def issue_app_token(self, user_id: str, current: str) -> str:
+        """Never outlives the token that asked for it, so a leaked one cannot keep renewing itself."""
+        with self.sessions.begin() as db:
+            current_ends = db.scalar(select(Token.expires_at).where(Token.token_hash == _sha256(current)))
+        return self.issue_token(user_id, min(now() + timedelta(days=APP_TOKEN_DAYS), current_ends))
+
+    def revoke_other_tokens(self, user_id: str, current: str) -> None:
+        with self.sessions.begin() as db:
+            db.execute(delete(Token).where(Token.user_id == user_id, Token.token_hash != _sha256(current)))
 
     def revoke_token(self, token: str) -> None:
         with self.sessions.begin() as db:

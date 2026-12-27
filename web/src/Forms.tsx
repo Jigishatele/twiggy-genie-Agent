@@ -110,19 +110,23 @@ export function ProfileDialog({ options, user, onUser, onClose }: { options: Opt
 export function ConnectDialog({ onClose }: { onClose: () => void }) {
   const [token, setToken] = useState('');
   const [error, setError] = useState('');
+  const [cancelled, setCancelled] = useState(false);
   const url = `${location.origin}/mcp`;
   const config = JSON.stringify({ mcpServers: { twiggy: { command: 'npx', args: ['-y', 'mcp-remote', url, '--header', 'Authorization:${TWIGGY_AUTH}'], env: { TWIGGY_AUTH: `Bearer ${token}` } } } }, null, 2);
   const cursor = JSON.stringify({ mcpServers: { twiggy: { url, headers: { Authorization: `Bearer ${token}` } } } }, null, 2);
   return (
     <Dialog title="Use Twiggy from Claude or Cursor" onClose={onClose}>
-      <p>Any MCP client can order for you with the same tools and safety checks. The token acts as you for 30 days, so keep it private.</p>
+      <p>Any MCP client can order for you with the same tools and safety checks. The token acts as you for 1 day, so keep it private.</p>
       <p>Endpoint: <code>{url}</code></p>
       {token ? (
         <>
           <h3>Claude Desktop: claude_desktop_config.json</h3><pre>{config}</pre>
           <h3>Cursor: .cursor/mcp.json</h3><pre>{cursor}</pre>
         </>
-      ) : <button className="primary" onClick={() => api('/tokens', {}).then((r) => setToken(r.token), (e) => setError(e.message))}>Create a token</button>}
+      ) : <button className="primary" onClick={() => api('/tokens', {}).then((r) => { setToken(r.token); setCancelled(false); }, (e) => setError(e.message))}>Create a token</button>}
+      <p>Shared a token by mistake? Cancel them all. This also logs you out on your other devices.</p>
+      <button className="quiet" onClick={() => api('/tokens', undefined, 'DELETE').then(() => { setToken(''); setCancelled(true); }, (e) => setError(e.message))}>Cancel all tokens</button>
+      {cancelled && <p role="status">All tokens are cancelled.</p>}
       {error && <p className="error" role="alert">{error}</p>}
     </Dialog>
   );

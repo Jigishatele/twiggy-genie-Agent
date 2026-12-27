@@ -80,4 +80,4 @@ These have regression tests in `tests/`.
 - **Bearer tokens, not OAuth.** The brief asks for a bearer token per user. Clients that accept only OAuth, such as custom connectors on claude.ai, need `mcp-remote` or a later OAuth layer.
 - **Stateless MCP.** The bearer token is turned into a user on every request. Nothing is kept between requests, so restarts do not break clients.
 - **One instance.** Live updates, rate limits and the simulator timer live in process memory. Running several instances would need Postgres `LISTEN/NOTIFY` or Redis. Order state is in Postgres, so the simulator catches up after a restart.
-- **Passwords** are hashed with scrypt, and only SHA-256 hashes of tokens are stored. The web session is an HttpOnly, SameSite cookie.
+- **Passwords** are hashed with scrypt, and only SHA-256 hashes of tokens are stored. Tokens a user creates for an MCP client last 1 day, never outlive the token that created them, and can all be cancelled. The web session is an HttpOnly, SameSite cookie.
