@@ -25,6 +25,7 @@ Open the [live app](https://twiggy-genie-yfol.onrender.com), sign up with any em
 | --- | --- |
 | `order something spicy under 300, no peanuts` | Genie picks a dish and shows a preview. Nothing is ordered yet |
 | `make it two` | The cart changes, and you get a new preview |
+| `yes` | Two dishes cost more than your ₹300 limit, so Genie asks once more |
 | `yes` | The order is placed, and its status updates live |
 | `I am hungry` | Too vague to act on, so Genie asks one question |
 | `mujhe kuch meetha khana hai` | Genie replies in Hinglish |
